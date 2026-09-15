@@ -13,6 +13,6 @@ module.exports = async (req, res) => {
         res.send(response);
     } catch (error) {
         console.error('AI Service Error:', error.message);
-        res.status(500).send("Error generating AI response");
+        res.status(500).send("Error generating AI response: " + error.message);
     }
 };
